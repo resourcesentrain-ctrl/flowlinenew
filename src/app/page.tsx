@@ -198,6 +198,7 @@ export default function FlowlineHomepage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Button 
                 size="lg"
+                onClick={() => router.push('/login')}
                 className="group bg-gradient-to-r from-[#57cd99] to-[#6dd5b9] hover:from-[#6dd5b9] hover:to-[#7ee0c9] text-white shadow-lg shadow-[#57cd99]/30 px-8"
               >
                 Get Started
@@ -206,6 +207,7 @@ export default function FlowlineHomepage() {
               <Button 
                 size="lg"
                 variant="outline"
+                onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
                 className="border-2 border-[#57cd99] text-[#57cd99] hover:bg-[#57cd99] hover:text-white px-8"
               >
                 View Demo

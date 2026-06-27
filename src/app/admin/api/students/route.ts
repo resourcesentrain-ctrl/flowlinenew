@@ -9,7 +9,7 @@ const StudentSchema = new Schema({
   phone: { type: String, required: true },
   email: { type: String, required: true },
   course: { type: String, required: true },
-  examPass: { type: String, required: true },
+  examPass: { type: String, default: 'not_attended' },
   preferredBatchDate: { type: String },
   enrollmentDate: { type: String },
   assignedSalesperson: { type: String },
